@@ -14,7 +14,8 @@ We develop CODESYS-based control software for mobile machines.
 ## 🎯 What We Work On
 
 - **Machine control logic**: control software for mobile machines such as
-  truck-mounted aerial platforms, built on a layered architecture.
+  fire truck superstructures and truck-mounted aerial platforms, built on a
+  layered architecture.
 - **Operator displays**: on-vehicle screens that show levels, states and
   alarms, and let the crew set limits.
 - **CAN communication**: reading field sensors over CAN and checking the
