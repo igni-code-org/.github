@@ -1,12 +1,12 @@
 # IGNI Code 🔥
-## Mobile Machine Control | CODESYS (ST) | CAN
+## Mobile Machine Control · CODESYS (ST) · CAN
 
 We develop CODESYS-based control software for mobile machines.
 
-[![Structured Text](assets/badges/structured-text.svg)](#)
-[![CODESYS](assets/badges/codesys.svg)](#)
-[![PLC](assets/badges/plc.svg)](#)
-[![HMI](assets/badges/hmi.svg)](#)
+![Structured Text](assets/badges/structured-text.svg)
+![CODESYS](assets/badges/codesys.svg)
+![PLC](assets/badges/plc.svg)
+![HMI](assets/badges/hmi.svg)
 
 ## 🎯 What We Work On
 
@@ -30,17 +30,21 @@ We develop CODESYS-based control software for mobile machines.
 
 Our repositories are private and carry a proprietary license.
 
-| Repository | What it is |
+| Repository | What It Is |
 |---|---|
-| `tap-control-platform` | Control software for a truck-mounted aerial platform: articulated-telescopic boom with turntable and levelled basket. Follows IEC 61508-3 and ISO 13849-1 software principles. SIL 2-Ready, no formal claim. In development. |
-| `water-foam-level` | Water and foam tank level indication for a fire truck over CAN, with a configuration page for sensor limits. |
+| `tap‑control‑platform` | Control software for a truck-mounted aerial platform (EN 280): articulated-telescopic boom with turntable and levelled basket. In development. |
+| `firetruck‑control‑platform` | Control software for a fire truck superstructure: multi-PLC, modular design. |
+| `water‑foam‑level` | Water and foam tank level indication for a fire truck over CAN, with a configuration page for sensor limits. |
+| `can‑diag‑logger` | CODESYS application for CAN bus diagnostics and logging on mobile machines. |
+| `operator‑displays‑demo` | Interactive browser demo of turntable ladder operator displays in four languages. |
+| `igni‑web‑site` | Source of ignicode.com in Turkish, English, Russian and Arabic. |
 
 ## 📫 Contact
 
 | | |
 |---|---|
 | **Web** | [ignicode.com](https://ignicode.com) |
-| **Email** | info@ignicode.com |
+| **Email** | [info@ignicode.com](mailto:info@ignicode.com) |
 | **Location** | Türkiye |
 
 ---
