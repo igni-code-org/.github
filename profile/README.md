@@ -32,8 +32,8 @@ Our repositories are private and carry a proprietary license.
 
 | Repository | What It Is |
 |---|---|
-| `tap‑control‑platform` | Control software for a truck-mounted aerial platform (EN 280): articulated-telescopic boom with turntable and levelled basket. In development. |
 | `firetruck‑control‑platform` | Control software for a fire truck superstructure: multi-PLC, modular design. |
+| `tap‑control‑platform` | Control software for a truck-mounted aerial platform (EN 280): articulated-telescopic boom with turntable and levelled basket. In development. |
 | `water‑foam‑level` | Water and foam tank level indication for a fire truck over CAN, with a configuration page for sensor limits. |
 | `can‑diag‑logger` | CODESYS application for CAN bus diagnostics and logging on mobile machines. |
 | `operator‑displays‑demo` | Interactive browser demo of turntable ladder operator displays in four languages. |
