@@ -1,5 +1,5 @@
 # IGNI Code 🔥
-## Mobile Machine Control · CODESYS (ST) · CAN
+## Mobile Machine Control · CODESYS (ST) · CAN / CANopen / J1939
 
 We develop CODESYS-based control software for mobile machines.
 
