@@ -3,8 +3,8 @@
 
 We develop CODESYS-based control software for mobile machines.
 
-![Structured Text](assets/badges/structured-text.svg)
 ![CODESYS](assets/badges/codesys.svg)
+![Structured Text](assets/badges/structured-text.svg)
 ![CAN](assets/badges/can.svg)
 ![CANopen](assets/badges/canopen.svg)
 ![J1939](assets/badges/j1939.svg)
