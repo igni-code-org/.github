@@ -54,7 +54,7 @@ Our repositories are private and carry a proprietary license.
 |---|---|
 | **Web** | [ignicode.com](https://ignicode.com) |
 | **Email** | [info@ignicode.com](mailto:info@ignicode.com) |
-| **Location** | Türkiye |
+| **Location** | İzmir, Türkiye |
 
 ---
 
