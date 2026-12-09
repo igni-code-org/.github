@@ -41,7 +41,7 @@ Our projects are private and carry a proprietary license.
 
 | Project | What It Is |
 |---|---|
-| **Fire Truck Control Platform** | Control software for a fire truck superstructure: multi-PLC, modular design. |
+| **Fire Truck Control** | Control software for a fire truck superstructure: multi-PLC, modular design. |
 | **Aerial Platform Control** | Control software for a truck-mounted aerial platform (EN 280): articulated-telescopic boom with turntable and leveled basket. In development. |
 | **Water and Foam Level System** | Water and foam tank level indication for a fire truck over CAN, with a configuration page for sensor limits. |
 | **CAN Diagnostics Logger** | CODESYS application for CAN bus diagnostics and logging on mobile machines. |
