@@ -35,18 +35,18 @@ We develop CODESYS-based control software for mobile machines such as fire truck
   ISO 13849-1, with SIL 2 as the target level. SIL 2-Ready, no formal
   certification.
 
-## 📂 Repositories
+## 📂 Projects
 
-Our repositories are private and carry a proprietary license.
+Our projects are private and carry a proprietary license.
 
-| Repository | What It Is |
+| Project | What It Is |
 |---|---|
-| `firetruck‑control‑platform` | Control software for a fire truck superstructure: multi-PLC, modular design. |
-| `tap‑control‑platform` | Control software for a truck-mounted aerial platform (EN 280): articulated-telescopic boom with turntable and leveled basket. In development. |
-| `water‑foam‑level` | Water and foam tank level indication for a fire truck over CAN, with a configuration page for sensor limits. |
-| `can‑diag‑logger` | CODESYS application for CAN bus diagnostics and logging on mobile machines. |
-| `operator‑displays‑demo` | Interactive browser demo of turntable ladder operator displays in four languages. |
-| `igni‑web‑site` | Source of ignicode.com in Turkish, English, Russian and Arabic. |
+| **Fire Truck Control Platform** | Control software for a fire truck superstructure: multi-PLC, modular design. |
+| **Aerial Platform Control** | Control software for a truck-mounted aerial platform (EN 280): articulated-telescopic boom with turntable and leveled basket. In development. |
+| **Water and Foam Level System** | Water and foam tank level indication for a fire truck over CAN, with a configuration page for sensor limits. |
+| **CAN Diagnostics Logger** | CODESYS application for CAN bus diagnostics and logging on mobile machines. |
+| **Operator Displays Demo** | Interactive browser demo of turntable ladder operator displays in four languages. |
+| **IGNI Code Website** | Source of ignicode.com in Turkish, English, Russian and Arabic. |
 
 ## 📫 Contact
 
