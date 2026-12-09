@@ -13,13 +13,14 @@ We develop CODESYS-based control software for mobile machines.
 
 ## 🎯 What We Work On
 
-- **Machine control logic**: control software for mobile machines such as
+- **Machine Control Logic**: control software for mobile machines such as
   fire truck superstructures and truck-mounted aerial platforms, built on a
   layered architecture.
-- **Operator displays**: on-vehicle screens that show levels, states and
-  alarms, and let the crew set limits.
-- **CAN communication**: reading field sensors over CAN and checking the
-  data before it reaches the control logic.
+- **Operator Displays**: on-vehicle screens that show levels, states and
+  alarms, and let service staff set limits.
+- **CAN Communication**: reading field sensors over CAN, CANopen and J1939,
+  and checking the data before it reaches the control logic.
+- **CAN Diagnostics**: CAN bus diagnostics and logging on the machine.
 
 ## 🛠 How We Build
 
