@@ -1,4 +1,8 @@
-# IGNI Code 🔥
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo/igni-code-horizontal-dark.svg">
+  <img alt="IGNI Code" src="assets/logo/igni-code-horizontal-light.svg" width="400">
+</picture>
+
 ## Mobile Machine Control · CODESYS (ST) · CAN / CANopen / J1939<br/>Off-Highway & Aerial Platforms
 
 We develop CODESYS-based control software for mobile machines such as fire trucks and aerial platforms.
